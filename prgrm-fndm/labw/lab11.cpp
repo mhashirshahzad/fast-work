@@ -25,7 +25,8 @@ void problem4() {
 	int i = 0, j = 0;
 	// top left and bottom right of subMatrix
 	int top = 0, left = 0, bottom = 0, right = 0;
-	
+	int maxSum = 0;
+
 	while (i < rA) {
 		j = 0;
 		while (j < cA) {
@@ -50,7 +51,10 @@ void problem3() {
 	int left = 0, top = 0, bottom = rowSize, right = colSize;
 
 	cout << "Spiralllyyy! : \n\n\n";
-	while (left <= right && top <= bottom) {
+	int i = 0, j = 0;
+	int count = 0;
+	while (count < rowSize * colSize) {
+		cout << matrix[i][j];
 
 		for (int i = left; i <= right; i++) {
 			cout << matrix[top][i];
